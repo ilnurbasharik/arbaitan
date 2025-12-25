@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Премиум Подписка</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Заголовок -->
+        <header class="header">
+            <h1><i class="fas fa-crown"></i> премиум подписка</h1>
+            <p class="subtitle">получить все возможности</p>
+        </header>
+
+        <!-- Особенности -->
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-ad"></i>
+                <span>без рекламы</span>
+            </div>
+            <div class="feature">
+                <i class="fas fa-lock-open"></i>
+                <span>все функции разблокированы</span>
+            </div>
+            <div class="feature">
+                <i class="fas fa-headset"></i>
+                <span>приоритетная поддержка</span>
+            </div>
+            <div class="feature">
+                <i class="fas fa-times-circle"></i>
+                <span>можно отменить в любой момент</span>
+            </div>
+        </div>
+
+        <hr class="divider">
+
+        <!-- Тарифы -->
+        <div class="plans-container">
+            <h2 class="section-title">премиум</h2>
+            
+            <div class="plans">
+                <!-- Базовый тариф -->
+                <div class="plan-card basic">
+                    <div class="plan-header">
+                        <h3>базовый</h3>
+                        <div class="price">99 <span>рублей</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Частичный доступ</li>
+                        <li><i class="fas fa-check"></i> Ограниченные функции</li>
+                        <li><i class="fas fa-times"></i> С рекламой</li>
+                        <li><i class="fas fa-times"></i> Стандартная поддержка</li>
+                    </ul>
+                    <button class="btn-plan" data-plan="Базовый" data-price="99">Выбрать тариф</button>
+                </div>
+
+                <!-- Премиум тариф -->
+                <div class="plan-card premium">
+                    <div class="plan-badge">ПОПУЛЯРНЫЙ</div>
+                    <div class="plan-header">
+                        <h3>премиум</h3>
+                        <div class="price">299 <span>рублей</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Без рекламы</li>
+                        <li><i class="fas fa-check"></i> Все функции разблокированы</li>
+                        <li><i class="fas fa-check"></i> Приоритетная поддержка</li>
+                        <li><i class="fas fa-check"></i> Можно отменить в любой момент</li>
+                    </ul>
+                    <button class="btn-plan btn-premium" data-plan="Премиум" data-price="299">
+                        <i class="fas fa-crown"></i> Купить премиум
+                    </button>
+                </div>
+
+                <!-- Pro тариф -->
+                <div class="plan-card pro">
+                    <div class="plan-header">
+                        <h3>Pro</h3>
+                        <div class="price">500 <span>рублей</span></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fas fa-check"></i> Все функции Премиум</li>
+                        <li><i class="fas fa-check"></i> Расширенные возможности</li>
+                        <li><i class="fas fa-check"></i> Персональный менеджер</li>
+                        <li><i class="fas fa-check"></i> Ранний доступ к новым функциям</li>
+                    </ul>
+                    <button class="btn-plan" data-plan="Pro" data-price="500">Выбрать тариф</button>
+                </div>
+            </div>
+        </div>
+
+        <hr class="divider">
+
+        <!-- Что вы получаете -->
+        <div class="benefits">
+            <h2 class="section-title">что вы получаете</h2>
+            <div class="benefits-grid">
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <i class="fas fa-ban"></i>
+                    </div>
+                    <h4>без рекламы</h4>
+                    <p>Наслаждайтесь контентом без раздражающей рекламы</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <i class="fas fa-life-ring"></i>
+                    </div>
+                    <h4>поддержка</h4>
+                    <p>Приоритетная помощь от нашей службы поддержки</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h4>все функции</h4>
+                    <p>Полный доступ ко всем функциям и возможностям</p>
+                </div>
+                <div class="benefit">
+                    <div class="benefit-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h4>контент</h4>
+                    <p>Эксклюзивный контент доступный только подписчикам</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Подвал -->
+        <footer class="footer">
+            <p>© 2024 Премиум Подписка. Все права защищены.</p>
+            <p>Подписка обновляется автоматически. Можно отменить в любой момент.</p>
+        </footer>
+    </div>
+
+    <!-- Модальное окно для покупки -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-header">
+                <i class="fas fa-shopping-cart"></i>
+                <h2 id="modalTitle">Оформление подписки</h2>
+            </div>
+            
+            <div class="modal-body">
+                <div class="selected-plan">
+                    <h3>Выбранный тариф: <span id="selectedPlanName">Премиум</span></h3>
+                    <p class="selected-price">Стоимость: <span id="selectedPrice">299</span> рублей/месяц</p>
+                </div>
+                
+                <form id="purchaseForm">
+                    <div class="form-group">
+                        <label for="email"><i class="fas fa-envelope"></i> Email</label>
+                        <input type="email" id="email" placeholder="ваш@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="card"><i class="fas fa-credit-card"></i> Номер карты</label>
+                        <input type="text" id="card" placeholder="1234 5678 9012 3456" required>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="expiry">Срок действия</label>
+                            <input type="text" id="expiry" placeholder="ММ/ГГ" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cvc">CVC</label>
+                            <input type="text" id="cvc" placeholder="123" required>
+                        </div>
+                    </div>
+                    
+                    <div class="payment-methods">
+                        <p>Способы оплаты:</p>
+                        <div class="payment-icons">
+                            <i class="fab fa-cc-visa"></i>
+                            <i class="fab fa-cc-mastercard"></i>
+                            <i class="fab fa-cc-mir"></i>
+                            <i class="fab fa-cc-paypal"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p class="secure">
+                            <i class="fas fa-lock"></i> Ваши данные защищены
+                        </p>
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-check"></i> Оплатить <span id="finalPrice">299</span> рублей
+                        </button>
+                    </div>
+                </form>
+                
+                <p class="cancel-info">
+                    <i class="fas fa-info-circle"></i> Подписка обновляется автоматически. 
+                    Вы можете отменить её в любое время в настройках аккаунта.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
